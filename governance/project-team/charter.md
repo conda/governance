@@ -1,12 +1,5 @@
 # Project Teams
 
-- [Project Teams](#project-teams)
-  - [Project Teams Details](#project-teams-details)
-    - [Project Requirements](#project-requirements)
-  - [Community Project Team Voting](#community-project-team-voting)
-  - [Nominate new member of a Community Project Team](#nominate-new-member-of-a-community-project-team)
-    - [Remove a Project Team Member](#remove-a-project-team-member)
-
 ## Project Teams Details
 
 A Project Team is a [_sub-team_](../governance.md#sub-teams) with a [_dynamic_ charter](../governance.md#dynamic-charter), except for a few caveats as detailed here. They exist to maintain a specific project (or possibly set of projects). Each project in `conda` or `conda-incubator` should belong to exactly one Project Team. This team is granted write access to the repos associated with the project.

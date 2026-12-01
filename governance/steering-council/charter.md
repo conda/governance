@@ -1,38 +1,5 @@
 # Steering Council
 
-- [Steering Council](#steering-council)
-  - [Steering Council Membership](#steering-council-membership)
-    - [Steering Council Size](#steering-council-size)
-    - [Provisional Members](#provisional-members)
-  - [Shared Funding Membership restrictions](#shared-funding-membership-restrictions)
-    - [Shared Funding: Proximate, Ultimate, and In Between](#shared-funding-proximate-ultimate-and-in-between)
-    - [Emeritus Steering](#emeritus-steering)
-      - [Tracking Funding](#tracking-funding)
-  - [Steering Council and Project Teams Interactions](#steering-council-and-project-teams-interactions)
-    - [Community Project Teams must be open to qualified new members](#community-project-teams-must-be-open-to-qualified-new-members)
-  - [Voting](#voting)
-    - [Posting results](#posting-results)
-    - [Quorum](#quorum)
-    - [Voting Total Examples](#voting-total-examples)
-  - [Voting items](#voting-items)
-    - [Enhancement Proposal Approval](#enhancement-proposal-approval)
-    - [Nominate new Steering Council member](#nominate-new-steering-council-member)
-    - [Nominate a Provisional Steering Council Member](#nominate-a-provisional-steering-council-member)
-    - [Remove a Provisional Steering Council Member](#remove-a-provisional-steering-council-member)
-    - [Resolve Overlapping Funding](#resolve-overlapping-funding)
-    - [Sub-team Formation](#sub-team-formation)
-    - [Sub-team Dissolution](#sub-team-dissolution)
-    - [Add Project/Repo to Incubator](#add-projectrepo-to-incubator)
-    - [Remove Project/Repo from Incubator](#remove-projectrepo-from-incubator)
-    - [Incorporate a Software Project into the main `conda` Organization](#incorporate-a-software-project-into-the-main-conda-organization)
-    - [Lock an Issue, Pull Request, Thread](#lock-an-issue-pull-request-thread)
-    - [Block a Contributor](#block-a-contributor)
-    - [Remove a Steering Council member](#remove-a-steering-council-member)
-    - [Spending of funds](#spending-of-funds)
-    - [Modifying the governance document](#modifying-the-governance-document)
-    - [Project Team Membership Appeal](#project-team-membership-appeal)
-    - [All Other Items](#all-other-items)
-
 ## Steering Council Membership
 
 Steering Council members need to 1) be invested in the conda ecosystem and community, and 2) have time and energy to contribute to conda Organization governance. Council members, with the exception of [provisional members](#provisional-members), will have a demonstrated record of prior service to the conda community.
@@ -272,7 +239,7 @@ The proposer must provide a sufficient justification as to why the provisional m
 ### Resolve Overlapping Funding
 
 In the case that more than two Steering Council members [share the same funding source](#shared-funding-membership-restrictions) and no agreement can be reached
-among the members with shared funding as to who will enter [emeritus status](../governance.md#emeritus-steering), the Steering Council will hold a simple
+among the members with shared funding as to who will enter [emeritus status](#emeritus-steering), the Steering Council will hold a simple
 plurality vote in order to resolve the funding conflict. Each member with shared funding will be listed as a separate option in the
 vote. The Steering Council will then vote on which member should be moved to emeritus status. The member who receives the most votes is moved to emeritus status. The quorum for this vote is five. In the case of a tie, the member is chosen at random.
 

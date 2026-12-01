@@ -1,23 +1,5 @@
 # conda community governance
 
-- [conda community governance](#conda-community-governance)
-  - [Naming \& Manifest](#naming--manifest)
-  - [Terminology](#terminology)
-  - [Teams \& Roles Overview](#teams--roles-overview)
-    - [Steering Council](#steering-council)
-    - [Sub-Teams](#sub-teams)
-      - [Dynamic Charter](#dynamic-charter)
-      - [Static Charter](#static-charter)
-    - [Project Teams](#project-teams)
-    - [External Contributors](#external-contributors)
-  - [Community, Federated \& Archive Maintenance (Projects)](#community-federated--archive-maintenance-projects)
-    - [Community Projects](#community-projects)
-    - [Federated Projects](#federated-projects)
-      - [The Rationale for Federated Projects](#the-rationale-for-federated-projects)
-    - [Archive Projects](#archive-projects)
-  - [Trademarks](#trademarks)
-  - [Incubation](#incubation)
-
 ## Naming & Manifest
 
 This document defines the _conda Organization_ as the body responsible for governing the tools, specifications, and libraries within the conda ecosystem, broadly speaking. This encompasses specific GitHub organizations, such as [`conda`](https://github.com/conda/), [`conda-incubator`](https://github.com/conda-incubator/) and [`conda-archive`](https://github.com/conda-archive/). Authors of particular software projects, such as [`conda`](https://github.com/conda/conda) or [`mamba`](https://github.com/mamba-org/mamba), are free to choose when their projects are included as part of the conda Organization.
