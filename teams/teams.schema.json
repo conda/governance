@@ -160,6 +160,23 @@
           "description": "The GitHub repositories this team owns or has write access to.",
           "title": "Repos"
         },
+        "repos_in": {
+          "anyOf": [
+            {
+              "items": {
+                "pattern": "^[a-zA-Z0-9\\-_\\.\\+]{1,128}/[a-zA-Z0-9\\-_\\.\\+\\*\\?\\[\\]!]{1,128}$",
+                "type": "string"
+              },
+              "type": "array"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "default": null,
+          "description": "Glob patterns (`org/name`, e.g. `conda-forge/*-feedstock`) of repositories this team can\nalso have write access to without listing them in `repos`, e.g. because access is granted\nelsewhere (like feedstocks listing the team in `extra.maintainers`). The repositories in\n`repos` must still be accessible. Without `repos_in`, `repos` must match exactly.",
+          "title": "Repos In"
+        },
         "orgs": {
           "anyOf": [
             {

@@ -42,6 +42,22 @@ class Resources(BaseModel):
         | None
     ) = ...
     """The GitHub repositories this team owns or has write access to."""
+    repos_in: (
+        list[
+            Annotated[
+                str,
+                Field(
+                    pattern=r"^[a-zA-Z0-9\-_\.\+]{1,128}/[a-zA-Z0-9\-_\.\+\*\?\[\]!]{1,128}$"
+                ),
+            ]
+        ]
+        | None
+    ) = None
+    """
+    Glob patterns (`org/name`, e.g. `conda-forge/*-feedstock`) of repositories this team can
+    also have write access to without listing them in `repos`, e.g. because access is granted
+    elsewhere (like feedstocks listing the team in `extra.maintainers`). The repositories in
+    `repos` must still be accessible. Without `repos_in`, `repos` must match exactly."""
     orgs: list[Annotated[str, Field(pattern=r"^[a-zA-Z0-9\-_\.\+]{1,128}$")]] | None = (
         None
     )
