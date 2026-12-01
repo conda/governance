@@ -44,6 +44,7 @@ import os
 import sys
 from collections.abc import Iterable
 from difflib import unified_diff
+from fnmatch import fnmatchcase
 from functools import cache
 from itertools import chain
 from pathlib import Path
@@ -435,7 +436,41 @@ def check_teams(
             )
             seen_repos.update(repos_in_file)
             repos_in_gh = sorted(access_to_repos(org, name), key=str.lower)
-            if set(repos_in_file) != set(repos_in_gh):
+            # resources.repos_in: globs of repos the team can also access without listing them
+            patterns = [
+                pattern.lower()
+                for pattern in team["resources"].get("repos_in") or ()
+                if pattern.lower().startswith(f"{org.lower()}/")
+            ]
+            if patterns:
+                matched = [
+                    repo
+                    for repo in repos_in_gh
+                    if repo not in repos_in_file
+                    and any(fnmatchcase(repo.lower(), p) for p in patterns)
+                ]
+                # counts as described for all-repos-described
+                seen_repos.update(matched)
+                if missing := [r for r in repos_in_file if r not in repos_in_gh]:
+                    eprint(
+                        f"::error::Team {org}/{name} has no write access to these repos "
+                        f"listed in resources.repos: {', '.join(missing)}",
+                        indent=4,
+                    )
+                    n_errors += 1
+                if unexpected := [
+                    r
+                    for r in repos_in_gh
+                    if r not in repos_in_file and r not in matched
+                ]:
+                    eprint(
+                        f"::error::Team {org}/{name} has write access to repos that are "
+                        "neither in resources.repos nor match resources.repos_in "
+                        f"({', '.join(patterns)}): {', '.join(unexpected)}",
+                        indent=4,
+                    )
+                    n_errors += 1
+            elif set(repos_in_file) != set(repos_in_gh):
                 report_diff(
                     "repositories", file=repos_in_file, github=repos_in_gh, indent=4
                 )
