@@ -22,3 +22,5 @@ jobs:
         uses: prefix-dev/setup-pixi@9936258fee697aff89b3fed6ca1f80a382ef694e # v0.11.3
       - name: Run linting
         run: pixi run lint --color=always --show-diff-on-failure
+      - name: Run tests
+        run: pixi run python -m unittest discover -s tests -v
