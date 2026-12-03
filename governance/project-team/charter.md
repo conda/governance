@@ -14,7 +14,7 @@ All projects must prominently list their maintenance status in their README and 
 
 **All conda projects must use an [OSI approved software license](https://opensource.org/).** We recommend and encourage the use of [BSD-family licenses](https://opensource.org/licenses/BSD-3-Clause). We recommend that specifications and documentation use [Creative Commons licenses](https://creativecommons.org/).
 
-[Project Teams](#project-teams) decide among themselves whether or not to move their projects in and out of `archive` status. The Steering Council must be notified before this change and will move `archive` projects to the `conda-archive` organization and mark them as archived.
+Project Teams decide among themselves whether or not to move their projects in and out of `archive` status. The Steering Council must be notified before this change and will move `archive` projects to the `conda-archive` organization and mark them as archived.
 
 ## Community Project Team Voting
 
