@@ -533,7 +533,7 @@ In alphabetical order,
 | --- | --- | --- | --- |
 | Angela Gloyna | [@angloyna](https://github.com/angloyna) |  |  |
 | Anthony Scopatz | [@scopatz](https://github.com/scopatz) |  |  |
-| Christopher J. 'CJ' Wright | [@cj-wright](https://github.com/cj-wright) |  |  |
+| Christopher J. 'CJ' Wright | [@CJ-Wright](https://github.com/CJ-Wright) |  |  |
 | Connor Martin | [@cjmartian](https://github.com/cjmartian) |  |  |
 | Crystal Soja | [@csoja](https://github.com/csoja) |  |  |
 | Dharhas Pothina | [@dharhas](https://github.com/dharhas) |  |  |
