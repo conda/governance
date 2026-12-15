@@ -35,11 +35,11 @@ jobs:
       pr_body: |
         New meeting notes available at ${env.hackmd_doc_url}.
 
-        Once done with the meeting, sync the note back to the repository by adding the `sync-hackmd-notes` label.
+        Once done with the meeting, sync the note back to the repository by adding the `auto::sync-hackmd-notes` label.
     secrets:
       HACKMD_TOKEN: ${{ secrets.HACKMD_TOKEN }}
   sync:
-    if: github.event.label.name == 'sync-hackmd-notes'
+    if: github.event.label.name == 'auto::sync-hackmd-notes'
     permissions:
       contents: write
       pull-requests: write
