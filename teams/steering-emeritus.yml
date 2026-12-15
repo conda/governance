@@ -8,6 +8,7 @@ charter: council
 details:
 resources:
   teams:
+    - conda-incubator/steering-emeritus
     - conda/steering-emeritus
   repos:
     - conda/assets
