@@ -1,6 +1,7 @@
 name: New Sub-team/Project Team
 description: Use this template to request a new sub-team or project team.
 title: Requesting New Sub-team/Project Team
+labels: ['type::new-team-request']
 body:
   - type: markdown
     attributes:
