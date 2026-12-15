@@ -19,11 +19,14 @@ members:
   danyeaw: https://github.com/conda/governance/issues/222
   dholth: https://github.com/conda/governance/issues/222
   ForgottenProgramme: https://github.com/conda/governance/issues/222
-  george-lorch: https://github.com/conda/governance/issues/222
   jezdez: https://github.com/conda/governance/issues/222
   kenodegard: https://github.com/conda/governance/issues/222
   marcoesters: https://github.com/conda/governance/issues/222
   ryanskeith: https://github.com/conda/governance/issues/222
-  schuylermartin45: https://github.com/conda/governance/issues/222
   travishathaway: https://github.com/conda/governance/issues/222
+  psteyer: https://github.com/conda/governance/issues/496
+  lrandersson: https://github.com/conda/governance/issues/496
+  camriddler: https://github.com/conda/governance/issues/496
 emeritus:
+  schuylermartin45: https://github.com/conda/governance/issues/496
+  george-lorch: https://github.com/conda/governance/issues/496
