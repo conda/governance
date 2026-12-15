@@ -1,0 +1,66 @@
+# Automation
+- name: auto::sync-hackmd-notes
+  description: "[bot] triggers syncing a HackMD document into the meeting notes"
+  color: "#ededed"
+  aliases: [sync-hackmd-notes]
+# Request types
+- name: type::incubation-request
+  description: request to add a project to conda-incubator
+  color: "#fff2cc"
+  aliases: [incubation]
+- name: type::graduation-request
+  description: request to move a project from conda-incubator to conda
+  color: "#fff2cc"
+- name: type::incorporation-request
+  description: request to add a project directly to conda, skipping incubation
+  color: "#fff2cc"
+- name: type::new-team-request
+  description: request to create a new sub-team or project team
+  color: "#fff2cc"
+# Votes
+- name: vote::open
+  description: a Steering Council vote is in progress
+  color: "#0e8a16"
+  aliases: [vote]
+- name: vote::passed
+  description: the vote concluded and the motion passed
+  color: "#0e8a16"
+- name: vote::failed
+  description: the vote concluded and the motion did not pass
+  color: "#0e8a16"
+# Project maintenance model (see README "Community, Federated & Archive Maintenance")
+- name: project::community
+  description: concerns a community-maintained project
+  color: "#c5def5"
+- name: project::federated
+  description: concerns a federated project
+  color: "#c5def5"
+- name: project::archive
+  description: concerns an archived project or a move to archive
+  color: "#c5def5"
+# Teams (use alongside @team mentions/assignment, not instead of them)
+- name: team::steering-council
+  description: needs action or resolution from the Steering Council
+  color: "#5319e7"
+- name: team::coc-committee
+  description: needs action from the Code of Conduct committee
+  color: "#5319e7"
+- name: team::cla-reviewers
+  description: needs action from the CLA reviewers
+  color: "#5319e7"
+- name: team::infrastructure
+  description: needs action from the infrastructure team
+  color: "#5319e7"
+- name: team::docs
+  description: needs action from the documentation team
+  color: "#5319e7"
+# Areas
+- name: area::policy
+  description: changes to governance policies or procedures
+  color: "#bfd4f2"
+- name: area::team-membership
+  description: adding, removing or changing team members
+  color: "#bfd4f2"
+- name: area::finance
+  description: budget, funding or fiscal-sponsor matters
+  color: "#bfd4f2"
