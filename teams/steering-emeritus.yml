@@ -10,11 +10,7 @@ resources:
   teams:
     - conda-incubator/steering-emeritus
     - conda/steering-emeritus
-  repos:
-    - conda/assets
-    - conda/ceps
-    - conda/cla
-    - conda/governance
+  repos: []
   other:
 links: []
 members:
