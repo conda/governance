@@ -3,6 +3,10 @@
   description: "[bot] triggers syncing a HackMD document into the meeting notes"
   color: "#ededed"
   aliases: [sync-hackmd-notes]
+# Dependencies (pairs with the global `dependencies` label)
+- name: pixi
+  description: updates to the pixi environment or lockfile
+  color: "#f4d751"
 # Request types
 - name: type::incubation-request
   description: request to add a project to conda-incubator
