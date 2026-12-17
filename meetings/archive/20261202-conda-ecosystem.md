@@ -16,7 +16,7 @@ Various parts of the conda ecosystem gather on a regular basis. This meeting bri
 
 1. ...
 1. ...
-1. ...
+1. DY: Dan Yeaw (@danyeaw), Anaconda
 
 <!-- Delete sections that do not apply before committing to repo -->
 <!-- Every agenda item must use the initials of the person adding the item -->
@@ -30,7 +30,8 @@ Various parts of the conda ecosystem gather on a regular basis. This meeting bri
 
 <!-- New releases, upcoming changes, ongoing votes --->
 
-- [ ] ...
+- [X] DY: [Wheels CEP is in RFC](https://github.com/conda/ceps/pull/145) 1 week left
+
 
 ## From previous meetings
 
