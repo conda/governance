@@ -8,12 +8,9 @@ charter: council
 details:
 resources:
   teams:
+    - conda-incubator/steering-emeritus
     - conda/steering-emeritus
-  repos:
-    - conda/assets
-    - conda/ceps
-    - conda/cla
-    - conda/governance
+  repos: []
   other:
 links: []
 members:
@@ -44,7 +41,7 @@ members:
       - https://github.com/conda/governance/pull/28
       - https://github.com/conda/governance/pull/169
       - https://github.com/conda/governance/pull/252
-  cj-wright:
+  CJ-Wright:
     full_name: Christopher J. 'CJ' Wright
     email: cjwright4242@gmail.com
     funder:
