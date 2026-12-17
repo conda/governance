@@ -16,8 +16,7 @@ on:
   pull_request:
     types:
       - labeled
-# You need to enable 'Allow GitHub Actions to create and approve pull requests'
-# in your Actions Settings too
+# You need to enable 'Allow GitHub Actions to create and approve pull requests' in your Actions Settings too
 
 jobs:
   create:

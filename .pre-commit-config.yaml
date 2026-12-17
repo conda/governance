@@ -13,7 +13,6 @@ repos:
         always_run: true
         require_serial: true
         pass_filenames: false
-      # generate some files
       - id: generate-schemas
         name: Generate JSON schemas
         entry: pixi run schemas
@@ -21,7 +20,6 @@ repos:
         always_run: true
         pass_filenames: false
         require_serial: true
-      # ruff
       - id: ruff
         name: ruff
         entry: pixi run ruff check --fix --exit-non-zero-on-fix --force-exclude
@@ -34,7 +32,6 @@ repos:
         language: system
         types_or: [python, pyi]
         require_serial: true
-      # pre-commit-hooks
       - id: trailing-whitespace-fixer
         name: trailing-whitespace-fixer
         entry: pixi run trailing-whitespace-fixer
@@ -65,7 +62,6 @@ repos:
         entry: pixi run check-yaml
         language: system
         types: [yaml]
-      # check-jsonschema
       - id: check-jsonschema
         name: check-jsonschema
         entry: pixi run check-jsonschema
@@ -79,13 +75,11 @@ repos:
         language: system
         types: [yaml]
         files: ^\.github/workflows/[^/]+$
-      # yamlfmt
       - id: yamlfmt
         name: yamlfmt
         entry: pixi run yamlfmt
         language: system
         types: [yaml]
-      # tombi
       - id: tombi-format
         name: tombi-format
         entry: pixi run tombi format
@@ -96,7 +90,6 @@ repos:
         entry: pixi run tombi lint
         language: system
         types: [toml]
-      # codespell
       - id: codespell
         name: codespell
         entry: pixi run codespell
@@ -105,14 +98,12 @@ repos:
         exclude_types: [csv]
         types: [text]
         args: [--write-changes]
-      # zizmor
       - id: zizmor
         name: zizmor
         entry: pixi run zizmor --min-severity high --fix .
         language: system
         types: [yaml]
         pass_filenames: false
-      # custom hooks
       - id: sync-steering-members
         name: Sync steering members
         entry: pixi run sync_steering_members
