@@ -1,0 +1,36 @@
+name: Sync Labels
+on:
+  # NOTE: github.event is workflow_dispatch payload:
+  # https://docs.github.com/en/developers/webhooks-and-events/webhooks/webhook-events-and-payloads#workflow_dispatch
+  workflow_dispatch:
+    inputs:
+      delete-unmapped:
+        description: Delete labels not defined in .github/labels.yml.
+        default: false
+        type: boolean
+      dry-run:
+        description: Run label synchronization workflow without making any changes.
+        default: false
+        type: boolean
+concurrency:
+  group: ${{ github.workflow }}-${{ github.repository }}
+  cancel-in-progress: true
+permissions:
+  contents: read
+jobs:
+  sync:
+    name: Sync labels
+    if: '!github.event.repository.fork'
+    runs-on: ubuntu-slim
+    permissions:
+      contents: read
+      issues: write # Required to create, update, and delete repository issue labels.
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: EndBug/label-sync@52074158190acb45f3077f9099fea818aa43f97a # v2.3.3
+        with:
+          config-file: .github/labels.yml
+          delete-other-labels: ${{ inputs.delete-unmapped }}
+          dry-run: ${{ inputs.dry-run }}
