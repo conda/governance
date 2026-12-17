@@ -261,7 +261,7 @@ To call for a standard vote, here is a template Issue/PR comment:
 
     **This vote will end on {date}, End of Day, [Anywhere on Earth](https://time.is/Anywhere_on_Earth) (AoE).**
 
-A `vote` label must be applied to the PR or issue.
+The `vote::open` label must be applied to the PR or issue.
 
 ### Posting results
 
@@ -275,7 +275,7 @@ Each "timed out" vote should be its own file.  The filename should reflect the t
 * Poll open and close dates
 * documentation of the vote reminders as detailed below
 
-Non-timed-out vote results should be documented in github PR/issue upon which the voting happened. A `vote` label must be applied to the PR or issue.
+Non-timed-out vote results should be documented in github PR/issue upon which the voting happened. Once the vote closes, replace the `vote::open` label with `vote::passed` or `vote::failed`.
 
 ### Quorum
 
