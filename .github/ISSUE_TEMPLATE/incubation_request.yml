@@ -1,7 +1,7 @@
 name: Request for Incubation
 description: Request to add a project to the conda-incubator organization.
 title: 'Request for incubation: '
-labels: [incubation]
+labels: ['type::incubation-request']
 body:
   - type: markdown
     attributes:

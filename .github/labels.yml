@@ -1,0 +1,130 @@
+# Labels shared with other conda repositories (copied from conda/infrastructure global.yml)
+# Types
+- name: type::documentation
+  description: request for improved documentation
+  color: "#ebb44a"
+  aliases: [documentation]
+- name: type::task
+  description: indicates a change that doesn't pertain to the code itself, e.g. updating CI/CQ, rebuilding package
+  color: "#ebb44a"
+- name: type::support
+  description: neither a bug nor feature, is really just a user having questions or difficulty somewhere
+  color: "#ebb44a"
+  aliases: [question]
+- name: type::epic
+  description: a highlevel collection of smaller related issues
+  color: "#ebb44a"
+# Pending
+- name: pending::feedback
+  description: indicates we are waiting on feedback from the user
+  color: "#d4c5f9"
+- name: pending::discussion
+  description: contains some ongoing discussion that needs to be resolved prior to proceeding
+  color: "#d4c5f9"
+# Resolution
+- name: duplicate
+  description: indicate issues/PRs that are duplicates of another
+  color: "#010440"
+- name: off-topic
+  description: not related to project, discussion is spam, or is otherwise nonsensical
+  color: "#010440"
+  aliases: [invalid]
+- name: works-as-intended
+  description: not a bug or feature is undesired; the project functions as intended
+  color: "#010440"
+  aliases: [wontfix]
+- name: help-wanted
+  description: we don't know the solution or we especially want a community member to contribute the code change
+  color: "#43b049"
+  aliases: [help wanted]
+# Modifiers
+- name: ¡important!
+  description: used to indicate particularly notable information
+  color: "#b60205"
+# Bots
+- name: locked
+  description: "[bot] locked due to inactivity"
+  color: "#ccd3d9"
+- name: stale
+  description: "[bot] marked as stale due to inactivity"
+  color: "#ccd3d9"
+- name: stale::recovered
+  description: "[bot] recovered after being marked as stale"
+  color: "#ccd3d9"
+- name: stale::closed
+  description: "[bot] closed after being marked as stale"
+  color: "#ccd3d9"
+# Labels specific to conda/governance
+# Automation
+- name: auto::sync-hackmd-notes
+  description: "[bot] triggers syncing a HackMD document into the meeting notes"
+  color: "#ccd3d9"
+  aliases: [sync-hackmd-notes]
+# Dependencies
+- name: dependencies
+  description: "[bot] PRs that update a dependency file"
+  color: "#99a637"
+- name: pixi
+  description: updates to the pixi environment or lockfile
+  color: "#99a637"
+# Request types
+- name: type::incubation-request
+  description: request to add a project to conda-incubator
+  color: "#ebb44a"
+  aliases: [incubation]
+- name: type::graduation-request
+  description: request to move a project from conda-incubator to conda
+  color: "#ebb44a"
+- name: type::incorporation-request
+  description: request to add a project directly to conda, skipping incubation
+  color: "#ebb44a"
+- name: type::new-team-request
+  description: request to create a new sub-team or project team
+  color: "#ebb44a"
+# Votes
+- name: vote::open
+  description: a Steering Council vote is in progress
+  color: "#0e8a16"
+  aliases: [vote]
+- name: vote::passed
+  description: the vote concluded and the motion passed
+  color: "#0e8a16"
+- name: vote::failed
+  description: the vote concluded and the motion did not pass
+  color: "#0e8a16"
+# Project maintenance model (see README "Community, Federated & Archive Maintenance")
+- name: project::community
+  description: concerns a community-maintained project
+  color: "#3b4fbf"
+- name: project::federated
+  description: concerns a federated project
+  color: "#3b4fbf"
+- name: project::archive
+  description: concerns an archived project or a move to archive
+  color: "#3b4fbf"
+# Teams (use alongside @team mentions/assignment, not instead of them)
+- name: team::steering-council
+  description: needs action or resolution from the Steering Council
+  color: "#5319e7"
+- name: team::coc-committee
+  description: needs action from the Code of Conduct committee
+  color: "#5319e7"
+- name: team::cla-reviewers
+  description: needs action from the CLA reviewers
+  color: "#5319e7"
+- name: team::infrastructure
+  description: needs action from the infrastructure team
+  color: "#5319e7"
+- name: team::docs
+  description: needs action from the documentation team
+  color: "#5319e7"
+# Areas
+- name: area::policy
+  description: changes to governance policies or procedures
+  color: "#bfd4f2"
+- name: area::team-membership
+  description: adding, removing or changing team members
+  color: "#bfd4f2"
+- name: area::finance
+  description: budget, funding or fiscal-sponsor matters
+  color: "#bfd4f2"

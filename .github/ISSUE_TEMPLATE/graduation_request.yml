@@ -3,7 +3,8 @@ description: >-
   Request a Steering Council vote to move a software project from conda-incubator to the main conda organization.
 title: Graduate `<project>` from conda-incubator to conda
 labels:
-  - vote
+  - type::graduation-request
+  - vote::open
 body:
   - type: markdown
     attributes:
