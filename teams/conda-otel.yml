@@ -1,0 +1,18 @@
+# yaml-language-server: $schema=./teams.schema.json
+name: conda-otel
+description: The team working on conda-otel
+charter: incubated-project
+details:
+resources:
+  teams:
+    - conda-incubator/conda-otel
+  repos:
+    - conda-incubator/conda-otel
+  other:
+links:
+  - https://github.com/conda/governance/issues/504
+members:
+  danyeaw: https://github.com/conda/governance/issues/504
+  jezdez: https://github.com/conda/governance/issues/504
+  lrandersson: https://github.com/conda/governance/issues/504
+emeritus:
