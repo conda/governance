@@ -70,5 +70,4 @@ PRs before 2024 were opened in `conda-incubator/governance`, which was later tra
   excluded when deciding if a vote passes), added voting examples, renamed "Graduate a Software
   Project" to "Incorporate a Software Project into the main `conda` Organization", and required a
   vote before submitting grant proposals.
-- **0.0.1** (2020-07-28): first version, written by Anthony Scopatz, CJ Wright, Matthew R. Becker,
-  Uwe Korn and Eric Dill.
+- **0.0.1** (2020-07-28): first version, written by [Anthony Scopatz](https://github.com/scopatz), [CJ Wright](https://github.com/CJ-Wright), [Matthew R. Becker](https://github.com/beckermr), [Uwe Korn](https://github.com/xhochy), and [Eric Dill](https://github.com/ericdill).
