@@ -30,7 +30,6 @@ resources:
     - conda/conda-package-handling
     - conda/conda-package-streaming
     - conda/conda-plugin-template
-    - conda/conda-prefix-replacement
     - conda/conda-pycosat-solver
     - conda/conda-pypi
     - conda/conda-rattler-solver
@@ -46,6 +45,7 @@ resources:
     - conda/issue-tracker
     - conda/menuinst
     - conda/pycosat
+    - conda/pytest-conda-solvers
     - conda/schemas
   other:
 links: []
