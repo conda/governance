@@ -1,0 +1,20 @@
+# NOTE: This file is a work in progress.
+# The information here reflected is provisional
+# and must not be interpreted as the ground truth.
+# yaml-language-server: $schema=./teams.schema.json
+name: sandbox-release-bots
+description: Special team to permission bots and automations across repositories
+charter: unknown
+details: Release bot team for the conda-sandbox org. It uses the conda-sandbox-bot account instead of conda-bot, so it can't share bots.yml.
+resources:
+  teams:
+    - conda-sandbox/release-bots
+  repos:
+    - conda-sandbox/releases
+    - conda-sandbox/upstream
+  other:
+links:
+  - https://github.com/conda/governance/issues/499
+members:
+  conda-sandbox-bot:
+emeritus:
